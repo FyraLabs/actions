@@ -8,6 +8,7 @@ RUN apk add \
     gcc \
     musl-dev \
     protoc \
+    protobuf-dev \
     rustup \
     zig \
     perl \
