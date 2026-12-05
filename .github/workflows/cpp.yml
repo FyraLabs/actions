@@ -7,7 +7,7 @@ on:
         description: Container image used for the job
         required: false
         type: string
-        default: ghcr.io/terrapkg/builder:f44
+        default: ghcr.io/fyralabs/ci:f45
       packages:
         description: Space-separated dnf packages required by the project
         required: false

@@ -1,4 +1,4 @@
-FROM ghcr.io/terrapkg/builder:f44
+FROM ghcr.io/terrapkg/builder:f45
 
 # Keep the image useful for both the Rust and C++ reusable checks. Project-specific
 # dependencies should still be supplied by the workflow inputs.
