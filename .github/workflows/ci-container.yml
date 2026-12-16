@@ -39,6 +39,6 @@ jobs:
           context: ci-container
           file: ci-container/Containerfile
           push: true
-          tags: ghcr.io/fyralabs/ci:f44
-          cache-from: type=gha,scope=fyralabs-ci-f44
-          cache-to: type=gha,mode=max,scope=fyralabs-ci-f44
+          tags: ghcr.io/fyralabs/ci:f45
+          cache-from: type=gha,scope=fyralabs-ci-f45
+          cache-to: type=gha,mode=max,scope=fyralabs-ci-f45

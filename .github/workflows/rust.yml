@@ -12,7 +12,7 @@ on:
       clippy-container:
         description: "The container configuration for the Clippy job, in JSON"
         required: false
-        default: '{"image":"ghcr.io/fyralabs/ci:f44"}'
+        default: '{"image":"ghcr.io/fyralabs/ci:f45"}'
         type: string
       clippy-pre:
         description: "Command to run before Clippy is run, useful for installing system deps"
@@ -37,7 +37,7 @@ on:
       test-container:
         description: "The container configuration for the test job, in JSON"
         required: false
-        default: '{"image":"ghcr.io/fyralabs/ci:f44"}'
+        default: '{"image":"ghcr.io/fyralabs/ci:f45"}'
         type: string
       test-pre:
         description: "Command to run before tests are executed, useful for installing system deps"
